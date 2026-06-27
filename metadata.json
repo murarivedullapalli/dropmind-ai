@@ -1,0 +1,8 @@
+{
+  "name": "DropMind AI",
+  "description": "AI-powered dropshipping business intelligence and product research platform that helps online merchants discover winning products, optimize pricing, select reliable suppliers, analyze competitor metrics, and generate high-converting marketing campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
